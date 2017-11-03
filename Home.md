@@ -18,7 +18,7 @@
 * Configuration Management -> Create Virtual Drive
 * Select Drives -> Select Media Type: SSD -> Choose Unconfigured Drives -> Check All -> Apply Changes
 * Save Configuration
-* // (back to main BIOS)
+* (back to main BIOS)
 * Network -> Network Device List (first device) -> IPv4 -> Configured, Enter IPs -> Save
 * (back to main BIOS)
 * Integrated Management Module
@@ -59,7 +59,7 @@ Add network bridge:
     auto eno2
     iface eno2 inet static
         address 192.168.0.1
-        pointopoint 192.168.0.2`
+        pointopoint 192.168.0.2
 
 ## Lower grub menu timeout
 /etc/default/grub
