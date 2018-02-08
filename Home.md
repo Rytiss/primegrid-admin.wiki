@@ -129,4 +129,4 @@ To detach from console, use Ctrl+]
     apt-get install mc apache2 mysql-server python perl build-essential php-cli php-gmp php-bcmath php-memcache php-memcached memcached dos2unix p7zip-full ntp zip bzip2
 
 # RAID/disk status
-    /opt/MegaRAID/storcli/stocli64 /c0 showID/storcli/stocli64 /c0 show
+    /opt/MegaRAID/storcli/storcli64 /c0 show
