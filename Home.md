@@ -1,11 +1,11 @@
 # IPs
-* 185.193.25.51 - pg-web
-* 185.193.25.52
-* 185.193.25.53
+* 185.193.25.51 - techec web
+* 185.193.25.52 - lt-s1 IMM2 (to be allocated)
+* 185.193.25.53 - lt-s1 dom0 (to be allocated)
 * 185.193.25.54 - lt-s2 dom0
-* 185.193.25.55 - lt-s1 dom0
+* 185.193.25.55 - techec dom0
 * 185.193.25.56 - lt-s2 IMM2
-* 185.193.25.57 - lt-s1 IMM2 _currently not working_
+* 185.193.25.57 - techec IMM2 _currently not working_
 
 # Installation
 
