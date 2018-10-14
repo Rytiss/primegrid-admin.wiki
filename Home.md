@@ -11,11 +11,11 @@
 
 ## BIOS
 * Boot Manager
-* Add Boot Options -> Generic Boot Option -> USB Storage
-* Change Boot Order -> (move USB to top)
-* Storage -> MegaRAID <ServeRAID M1210> Configuration Utility -> Main Menu
-* Drive Manager -> make all drives "Unconfigured Good"
-* Configuration Management -> Create Virtual Drive
+* Add Boot Option -> Generic Boot Option -> USB Storage
+* Change Boot Order -> (move USB to top using +/- keys)
+* System Settings -> Storage -> MegaRAID <ServeRAID M1210> Configuration Utility -> Main Menu
+* Drive Manager -> make all SSD drives "Unconfigured Good"
+* Configuration Management -> Create Virtual Drive (ignore JBOD message)
 * Select Drives -> Select Media Type: SSD -> Choose Unconfigured Drives -> Check All -> Apply Changes
 * Save Configuration
 * (back to main BIOS)
