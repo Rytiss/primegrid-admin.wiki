@@ -8,6 +8,9 @@ MTM: 3633EXG (chassis: 3633AC1)
 
 S/N: S412HWD
 
+* 240GB SSD 01GT771 (2x)
+* 1TB HDD 81Y9791
+
 # IPs
 * 185.193.25.51 - techec web
 * 185.193.25.52 - lt-s1 IMM2 (to be allocated)
