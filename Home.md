@@ -2,7 +2,7 @@
 
 ## S1
 
-* Lenovo System X 3250 M6 *
+**Lenovo System X 3250 M6**
 
 MTM: 3633EXG (chassis: 3633AC1)
 S/N: S412HWD
