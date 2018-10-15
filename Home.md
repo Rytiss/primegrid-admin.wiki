@@ -4,12 +4,12 @@
 
 * **Lenovo System X 3250 M6** 3633EXG (chassis: 3633AC1); S/N: S412HWD
 * 240GB SSD 01GT771 (2x)
-* 1TB HDD 81Y9791
+* 1TB HDD 81Y9791; S/N ZBS1FDSV
 
 ## S2
 
 * **Lenovo System X 3250 M6** 3633EXG; S/N: S40LTE8
-* 240GB SSD (2x); S/N: 
+* 240GB SSD (2x);
 * 1 TB HDD 81Y9791 (to be installed)
 
 # IPs
