@@ -9,7 +9,7 @@
 ## S2
 
 * **Lenovo System X 3250 M6** 3633EXG; S/N: S40LTE8
-* 240GB SSD (2x)
+* 240GB SSD (2x); S/N: 
 * 1 TB HDD 81Y9791 (to be installed)
 
 # IPs
@@ -49,6 +49,10 @@ Partitioning:
 ## Virtualization
 
     apt-get update && apt-get install xen-system xen-tools
+
+## Software
+
+    apt-get install smartmontools
 
 ## Networking
 Add network bridge:
