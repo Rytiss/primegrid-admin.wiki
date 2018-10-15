@@ -97,6 +97,21 @@ Add network bridge:
 
     PermitRootLogin yes
 
+## Create LVM Volume Groups ##
+
+Find out which volume is which disk
+
+    fdisk /dev/sda
+    (p)
+    fdisk /dev/sdb
+    (p)
+
+Using the information obtained above, create volume groups. Values below are S1.
+
+    vgcreate vg-hdd /dev/sda1
+    vgcreate vg-ssd /dev/sdb4
+    vgdisplay
+
 ## Check LVM free space
     lvdisplay
 
