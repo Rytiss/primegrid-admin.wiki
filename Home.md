@@ -118,24 +118,29 @@ Using the information obtained above, create volume groups. Values below are S1.
     vgcreate vg-ssd /dev/sdb4
     vgdisplay
 
+## Create LVM Logical Volumes
+
+    lvcreate -n lvm-hdd -L 931.50G vg-hdd
+    lvcreate -n lvm-sdd -L 216.06G vg-ssd
+
 ## Check LVM free space
     lvdisplay
 
-## Create VM
+## Create VMs
 
 Note: debootstrap takes a while to install the guest system. Do not abort.
 
 Note: network configuration will have to be modified in /etc/network/interfaces to specify netmask and gateway.
 
 ### lt-s1
-    xen-create-image --ip 185.193.25.51 --lvm vg0 --hostname pg-web --memory 29G --vcpus 8 --noswap --size 216G
+    xen-create-image --ip 185.193.25.51 --lvm lvm-ssd --hostname pg-web --memory 29G --vcpus 8 --noswap --size 216G
 
 ### lt-s2
-    xen-create-image --ip xxx --lvm vg0 --hostname pg-db2 --memory 22G --vcpus 8 --noswap --size XXG
+    xen-create-image --ip xxx --lvm lvm-ssd --hostname pg-db2 --memory 22G --vcpus 8 --noswap --size XXG
 
-    xen-create-image --ip xxx --lvm vg0 --hostname pg-prpnet --memory 8G --vcpus 2 --noswap --size XXG
+    xen-create-image --ip xxx --lvm lvm-ssd --hostname pg-prpnet --memory 8G --vcpus 2 --noswap --size XXG
 
-    xen-create-image --ip xxx --lvm vg0 --hostname pg-dev --memory 4G --vcpus 2 --noswap --size XXG
+    xen-create-image --ip xxx --lvm lvm-ssd --hostname pg-dev --memory 4G --vcpus 2 --noswap --size XXG
 
 ## Autostart VM on reboot
     mkdir -p /etc/xen/auto
