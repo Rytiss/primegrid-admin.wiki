@@ -1,3 +1,12 @@
+# Hardware
+
+## S1
+
+* Lenovo System X 3250 M6 *
+
+MTM: 3633EXG (chassis: 3633AC1)
+S/N: S412HWD
+
 # IPs
 * 185.193.25.51 - techec web
 * 185.193.25.52 - lt-s1 IMM2 (to be allocated)
