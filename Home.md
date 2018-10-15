@@ -6,6 +6,12 @@
 * 240GB SSD 01GT771 (2x)
 * 1TB HDD 81Y9791
 
+## S2
+
+* **Lenovo System X 3250 M6** 3633EXG; S/N: S40LTE8
+* 240GB SSD (2x)
+* 1 TB HDD 81Y9791 (to be installed)
+
 # IPs
 * 185.193.25.51 - techec web
 * 185.193.25.52 - lt-s1 IMM2 (to be allocated)
