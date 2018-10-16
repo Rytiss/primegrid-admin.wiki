@@ -20,6 +20,9 @@
 * 185.193.25.55 - techec dom0
 * 185.193.25.56 - lt-s2 IMM2
 * 185.193.25.57 - techec IMM2 _currently not working_
+* 185.193.25.77
+* 185.193.25.78
+* 185.193.25.79
 
 # Installation
 
