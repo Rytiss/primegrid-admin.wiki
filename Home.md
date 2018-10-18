@@ -14,8 +14,8 @@
 
 # IPs
 * 185.193.25.51 - techec web
-* 185.193.25.52 - lt-s1 IMM2 (to be allocated)
-* 185.193.25.53 - lt-s1 dom0 (to be allocated)
+* 185.193.25.52 - lt-s1 IMM2
+* 185.193.25.53 - lt-s1 dom0
 * 185.193.25.54 - lt-s2 dom0
 * 185.193.25.55 - techec dom0
 * 185.193.25.56 - lt-s2 IMM2
@@ -35,9 +35,9 @@
 * Configuration Management -> Create Virtual Drive (ignore JBOD message)
 * Select Drives -> Select Media Type: SSD -> Choose Unconfigured Drives -> Check All -> Apply Changes
 * Save Configuration
-* (back to main BIOS)
+* (back to System Settings)
 * Network -> Network Device List (first device) -> IPv4 -> Configured, Enter IPs -> Save
-* (back to main BIOS)
+* (back to System Settings)
 * Integrated Management Module
 * DHCP Control -> Static IP as provided by datacenter
 
